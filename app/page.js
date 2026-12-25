@@ -213,7 +213,7 @@ export default function PortalReservasi() {
                       </dl>
                       <ul className="mt-4 flex flex-wrap gap-2" aria-label={`Halaman dalam ${t.merek}`}>
                         {t.halaman.map(([href, label]) => (
-                          <li key={href}><a href={t.url + href} target="_blank" rel="noopener noreferrer" className="inline-flex min-h-8 items-center gap-1 rounded-md border border-navy/30 px-2.5 text-xs font-bold transition hover:border-oranyer-ink hover:text-oranyer-ink">{label} <ArrowUpRight size={12} aria-hidden="true" /></a></li>
+                          <li key={label}><a href={t.url + href} target="_blank" rel="noopener noreferrer" className="inline-flex min-h-8 items-center gap-1 rounded-md border border-navy/30 px-2.5 text-xs font-bold transition hover:border-oranyer-ink hover:text-oranyer-ink">{label} <ArrowUpRight size={12} aria-hidden="true" /></a></li>
                         ))}
                       </ul>
                     </div>
